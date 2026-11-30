@@ -27,9 +27,7 @@
 Sou desenvolvedor de software com foco em **Back-End** e experiência prática na construção de APIs REST, modelagem de bancos de dados.
 
 - 🎓 **Formação:** Concluindo **Análise e Desenvolvimento de Sistemas (ADS)** na **FATEC Mogi das Cruzes**.
-- 💼 **Experiência Tech:** Atuei como estagiário de **Desenvolvimento Back-End (TypeScript)** colaborando no ciclo de vida das aplicações.
-- 📚 **Estudos Atuais:** Aprofundando fundamentos da computação no **CS50 (Harvard)**, preparando-me para a certificação **GitHub Foundations**.
-
+- 💼 **Experiência Tech:** Atuei como estagiário de **Desenvolvimento Back-End (TypeScript)** e freelancer como **Desenvolvedor Fullstack (C#)** como colaborando no ciclo de vida das aplicações.
 ---
 
 ### 🚀 Projetos em Destaque
